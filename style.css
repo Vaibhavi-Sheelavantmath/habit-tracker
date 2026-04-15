@@ -1,0 +1,196 @@
+/*
+ * style.css — Simplified Habit Tracker
+ * Beginner College Project Style (Slightly Styled)
+ */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f7f9fb; /* light grey-blue background */
+    color: #333333;
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    background-color: #ffffff;
+    padding: 25px;
+    border: 1px solid #e1e4e8;
+    border-radius: 8px; /* Small border radius */
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05); /* very soft shadow */
+}
+
+h1, h2, h3 {
+    color: #2c3e50;
+}
+
+header {
+    border-bottom: 2px solid #3498db;
+    margin-bottom: 20px;
+}
+
+header h1 {
+    color: #3498db; /* pastel blue main title */
+    margin-bottom: 5px;
+}
+
+/* Feedback messages */
+.message {
+    background-color: #e8f8f5;
+    border: 1px solid #1abc9c;
+    border-radius: 4px;
+    padding: 10px;
+    margin-bottom: 20px;
+    color: #0e6251;
+}
+
+/* Divider for sections */
+.section {
+    border-top: 1px solid #eaeded;
+    padding-top: 20px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+form { margin: 0; }
+label { font-weight: bold; margin-right: 5px; color: #555; }
+input[type="text"], select {
+    padding: 6px;
+    margin-right: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+/* Buttons */
+button {
+    padding: 6px 14px;
+    background-color: #3498db; /* Light blue accent */
+    color: white;
+    border: 1px solid #2980b9;
+    border-radius: 4px; /* Rounded corners */
+    cursor: pointer;
+    transition: background-color 0.2s ease; /* Very light hover effect */
+}
+
+button:hover {
+    background-color: #2980b9;
+}
+
+.btn-secondary {
+    background-color: #f0f3f4;
+    color: #333;
+    border: 1px solid #bdc3c7;
+}
+
+.btn-secondary:hover {
+    background-color: #e5e8e8;
+}
+
+.btn-small {
+    padding: 4px 10px;
+    font-size: 12px;
+}
+
+/* Habit List & Box */
+.habit-list {
+    margin-top: 15px;
+}
+
+/* Habit cards with soft shadow and radius */
+.habit-box {
+    border: 1px solid #e1e4e8;
+    border-radius: 6px;
+    padding: 12px 15px;
+    margin-bottom: 12px;
+    background-color: #ffffff;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* Very subtle tint for completed habits */
+.habit-box.completed {
+    background-color: #f2fcf5;
+    border-color: #2ecc71;
+}
+
+/* Splitting habit box into main (left) and right */
+.habit-main {
+    display: flex;
+    align-items: center;
+}
+
+.habit-right {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.habit-info {
+    margin-left: 15px;
+}
+
+.habit-name {
+    font-weight: bold;
+    font-size: 16px;
+    color: #2c3e50;
+    margin-bottom: 4px;
+}
+
+.habit-name.struck {
+    text-decoration: line-through;
+    color: #95a5a6;
+}
+
+.habit-meta {
+    font-size: 13px;
+    color: #7f8c8d;
+}
+
+/* Difficulty Badges */
+.badge {
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-weight: bold;
+    font-size: 11px;
+    text-transform: uppercase;
+}
+
+.diff-easy { background-color: #d5f5e3; color: #1e8449; }
+.diff-medium { background-color: #fdebd0; color: #d68910; }
+.diff-hard { background-color: #fadbd8; color: #c0392b; }
+
+/* Streak Display */
+.habit-streak {
+    font-weight: bold;
+    color: #e67e22; /* Soft orange to stand out */
+    background-color: #fff3e0;
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 13px;
+    border: 1px solid #fde0c4;
+}
+
+/* Actions inside the habit box */
+.habit-actions a {
+    text-decoration: none;
+    color: #3498db;
+    font-size: 13px;
+}
+
+.habit-actions a:hover {
+    text-decoration: underline;
+}
+
+/* Utilities */
+.inline { display: inline; }
+ul { padding-left: 20px; }
+hr {
+    border: none;
+    border-top: 1px solid #eaeded;
+    margin-top: 30px;
+    margin-bottom: 10px;
+}
+footer { text-align: center; color: #95a5a6; }

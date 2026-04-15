@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+    data.xml - Central data store for the Habit Tracker
+    All habits, daily logs, mood entries, and history are stored here.
+    PHP reads/writes this file using SimpleXML.
+-->
+<habittracker>
+  <!-- ===== HABIT SUGGESTIONS for "Habit of the Day" feature ===== -->
+  <suggestions>
+    <suggestion>Drink 8 glasses of water 💧</suggestion>
+    <suggestion>Read for 20 minutes 📚</suggestion>
+    <suggestion>Take a 10-minute walk 🚶</suggestion>
+    <suggestion>Write in a journal ✍️</suggestion>
+    <suggestion>Meditate for 5 minutes 🧘</suggestion>
+    <suggestion>Stretch for 10 minutes 🤸</suggestion>
+    <suggestion>Call a friend or family member 📞</suggestion>
+    <suggestion>Learn something new for 15 minutes 🎓</suggestion>
+    <suggestion>Do 10 push-ups 💪</suggestion>
+    <suggestion>Eat a fruit or vegetable 🥦</suggestion>
+    <suggestion>Spend 30 minutes screen-free 📵</suggestion>
+    <suggestion>Practice gratitude — list 3 things 🙏</suggestion>
+  </suggestions>
+  <!-- ===== USER HABITS (CRUD managed) ===== -->
+  <habits>
+    <!-- Example habits — users can edit/delete these -->
+    <habit id="2">
+      <name>sleep well</name>
+      <difficulty>Hard</difficulty>
+      <streak>2</streak>
+      <completed>yes</completed>
+      <last_completed>2026-04-15</last_completed>
+    </habit>
+    <habit id="3">
+      <name>code</name>
+      <difficulty>Hard</difficulty>
+      <streak>1</streak>
+      <completed>yes</completed>
+      <last_completed>2026-04-14</last_completed>
+    </habit>
+    <habit id="4">
+      <name>repeat</name>
+      <difficulty>Medium</difficulty>
+      <streak>1</streak>
+      <completed>yes</completed>
+      <last_completed>2026-04-14</last_completed>
+    </habit>
+    <habit id="6">
+      <name>call mom</name>
+      <difficulty>Hard</difficulty>
+      <streak>1</streak>
+      <completed>yes</completed>
+      <last_completed>2026-04-14</last_completed>
+    </habit>
+    <habit id="7">
+      <name>listen to podcast</name>
+      <difficulty>Medium</difficulty>
+      <streak>1</streak>
+      <completed>yes</completed>
+      <last_completed>2026-04-14</last_completed>
+    </habit>
+    <habit id="8">
+      <name>running</name>
+      <difficulty>Hard</difficulty>
+      <streak>1</streak>
+      <completed>yes</completed>
+      <last_completed>2026-04-14</last_completed>
+    </habit>
+    <habit id="9">
+      <name>hey everyone</name>
+      <difficulty>Hard</difficulty>
+      <streak>1</streak>
+      <completed>yes</completed>
+      <last_completed>2026-04-14</last_completed>
+    </habit>
+  </habits>
+  <!-- ===== DAILY LOG: mood + date ===== -->
+  <daily>
+    <date>2026-04-14</date>
+    <mood>😐</mood>
+  </daily>
+  <!-- ===== HISTORY: last 3 days of completion summaries ===== -->
+  <history>
+    <!-- Each entry stores date and completed/total counts -->
+    <entry>
+      <date>2026-04-09</date>
+      <completed>0</completed>
+      <total>6</total>
+    </entry>
+    <entry>
+      <date>2026-04-09</date>
+      <completed>6</completed>
+      <total>6</total>
+    </entry>
+    <entry>
+      <date>2026-04-09</date>
+      <completed>6</completed>
+      <total>6</total>
+    </entry>
+  </history>
+</habittracker>
